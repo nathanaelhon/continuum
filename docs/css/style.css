@@ -136,3 +136,45 @@ footer {
         font-size: 32px;
     }
 }
+
+/* Vintage pixel art */
+
+img {
+    image-rendering: pixelated;
+}
+
+h2 img {
+    vertical-align: middle;
+    margin-right: 8px;
+}
+/* Animated globe header */
+
+.title-container {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 12px;
+}
+
+.globe {
+    width: 64px;
+    height: 64px;
+    image-rendering: pixelated;
+}
+
+/* Responsive globe sizing */
+
+@media (max-width: 600px) {
+    .globe {
+        width: 36px;
+        height: 36px;
+    }
+
+    .title-container {
+        gap: 5px;
+    }
+
+    .title-container h1 {
+        font-size: 26px;
+    }
+}
