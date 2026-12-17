@@ -1,0 +1,138 @@
+/* Project Continuum - 1995 Edition */
+
+body {
+    background-color: #c0c0c0;
+    color: #000000;
+    font-family: "Times New Roman", Times, serif;
+    font-size: 18px;
+    max-width: 760px;
+    margin: 20px auto;
+    padding: 15px;
+}
+
+/* Main title */
+
+header {
+    text-align: center;
+    background-color: #000080;
+    color: white;
+    border: 5px outset #dddddd;
+    padding: 15px;
+}
+
+h1 {
+    font-size: 46px;
+    color: #ffff00;
+    text-shadow: 3px 3px #000000;
+    margin: 10px 0;
+}
+
+h2 {
+    color: #800000;
+}
+
+h3 {
+    font-style: italic;
+    color: #00ffff;
+}
+
+/* Navigation */
+
+nav {
+    text-align: center;
+    padding: 10px;
+    background-color: #c0c0c0;
+    border: 3px outset #eeeeee;
+    line-height: 2.2;
+}
+
+nav a {
+    display: inline-block;
+    padding: 3px 10px;
+    background-color: #c0c0c0;
+    border: 3px outset #eeeeee;
+    font-weight: bold;
+}
+
+nav a:active {
+    border-style: inset;
+}
+
+/* Classic hyperlink colors */
+
+a:link {
+    color: #0000ee;
+}
+
+a:visited {
+    color: #551a8b;
+}
+
+a:hover {
+    color: #ff0000;
+}
+
+/* Horizontal separators */
+
+hr {
+    border: 2px inset #eeeeee;
+    margin: 20px 0;
+}
+
+/* Project lists */
+
+ul {
+    list-style-type: square;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+li::marker {
+    color: #000080;
+}
+
+/* Under construction banner */
+
+.construction {
+    background: repeating-linear-gradient(
+        135deg,
+        #000000 0px,
+        #000000 15px,
+        #ffff00 15px,
+        #ffff00 30px
+    );
+    text-align: center;
+    padding: 12px;
+    border: 3px outset #eeeeee;
+}
+
+.construction strong {
+    display: block;
+    background-color: #ffff00;
+    color: #000000;
+    font-family: Arial, sans-serif;
+    padding: 10px;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    font-size: 14px;
+    font-style: italic;
+}
+
+/* Smaller screens */
+
+@media (max-width: 600px) {
+    body {
+        margin: 5px;
+        padding: 8px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+}
