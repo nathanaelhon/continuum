@@ -1,8 +1,42 @@
+<div align="center">
+
+<img src="docs/images/earth.gif" width="96">
+
 # Project Continuum
 
-A personal exploration of the history, architecture,
-and evolution of modern computing.
+### A Journey Through Computing History
 
+**From Bell Labs to building my own operating system.**
+
+[Visit the Official Website](https://nathanaelhon.github.io/continuum/)
+
+---
+
+</div>
+
+## About This Project
+
+Project Continuum is my personal exploration of the
+history, architecture and evolution of modern computing.
+
+My goal is to understand how computers evolved by
+reconstructing historical computing environments,
+experimenting with early operating systems and
+ultimately building my own Linux distribution.
+
+This project is built around learning through hands-on
+experimentation, curiosity and discovery.
+
+## Project Roadmap
+
+| Phase | Project | Status |
+|-------|---------|--------|
+| 0 | Infrastructure | 🟢 In Progress |
+| I | Bell Labs | ⏳ Planned |
+| II | Internet 1995 | ⏳ Planned |
+| III | HonOS | ⏳ Planned |
+
+---
 ## Phase 0 — Infrastructure
 - Linux system administration
 - Cloud storage and automated backups
