@@ -1,0 +1,37 @@
+# Authentication and credentials
+.env
+.env.*
+client_secret*.json
+credentials*.json
+token*.json
+rclone.conf
+*.pem
+*.key
+
+# Virtual hard disks and installation media
+*.img
+*.iso
+*.qcow2
+*.vdi
+*.vmdk
+*.vhd
+*.vhdx
+
+# Backups and archives
+Backups/
+backups/
+*.tar
+*.tar.gz
+*.tar.xz
+*.zip
+*.7z
+
+# Temporary files
+*.tmp
+*.log
+*.swp
+*~
+
+# Private project data
+private/
+secrets/
